@@ -1,6 +1,6 @@
 {
-  "versionCode": 325,
-  "versionName": "3.2.5",
-  "url": "https://github.com/Dirga-Tech/gootify-releases/releases/download/v3.2.5/Gootify-3.2.5.apk",
-  "changelog": "• Rilis resmi Gootify v3.2.5 by DirgaTech\n• Streaming YouTube Music lengkap, lirik multi-provider, & terjemahan\n• Pemisah Vokal & Instrumen, Poster Musik, Video Lirik, & Simpan ke Perangkat\n• Sistem Listener Level, Streak Percikan Api, & Auto-Update resmi DirgaTech"
+  "versionCode": 326,
+  "versionName": "3.2.6",
+  "url": "https://github.com/Dirga-Tech/gootify-releases/releases/download/v3.2.6/Gootify-3.2.6.apk",
+  "changelog": "• Pembaruan Gootify v3.2.6 by DirgaTech\n• Cover Ringkasan baru berlogo resmi Gootify, bulan & tahun dinamis, dan penyimpanan permanen\n• Perbaikan kata aktivasi suara 'Hei Gootify'\n• Pembaruan halaman Tentang, link bagikan lagu, deep link gootify://, dan isolasi intent aplikasi"
 }
