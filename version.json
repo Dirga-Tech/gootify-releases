@@ -1,6 +1,6 @@
 {
-  "versionCode": 326,
-  "versionName": "3.2.6",
-  "url": "https://github.com/Dirga-Tech/gootify-releases/releases/download/v3.2.6/Gootify-3.2.6.apk",
-  "changelog": "• Pembaruan Gootify v3.2.6 by DirgaTech\n• Cover Ringkasan baru berlogo resmi Gootify, bulan & tahun dinamis, dan penyimpanan permanen\n• Perbaikan kata aktivasi suara 'Hei Gootify'\n• Pembaruan halaman Tentang, link bagikan lagu, deep link gootify://, dan isolasi intent aplikasi"
+  "versionCode": 327,
+  "versionName": "3.2.7",
+  "url": "https://github.com/Dirga-Tech/gootify-releases/releases/download/v3.2.7/Gootify-3.2.7.apk",
+  "changelog": "• Pembaruan Gootify v3.2.7 by DirgaTech\n• Tambahan mode Portrait 9:16 untuk Video Lirik (TikTok / Shorts / Reels) sambil mempertahankan mode Landscape 16:9\n• 5 model tampilan Portrait: Kaset Klasik, Cinematic, Kartu Player, Vinyl Panggung, dan Minimalis\n• Pilihan latar belakang (Hitam, Blur Sampul, Gradasi, Aurora), 4 gaya font, ukuran & posisi vertikal lirik, serta panduan Area Aman & pratinjau layar penuh"
 }
