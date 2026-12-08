@@ -8,7 +8,7 @@
 
 # Gootify
 
-**Pemutar Musik Android Modern dengan Liquid Glass UI, Dynamic Island 3D, Lirik Multi-Provider, Vocal Remover, & Gamifikasi Musik**
+**Pemutar Musik Android Modern dengan Liquid Glass UI, LockScreen Player, CanvasArt, Video Lirik 9:16 & 16:9, Poster 3D Live, Listen Together Online & LAN, & Vocal Remover**
 
 <p>
   <a href="https://github.com/Dirga-Tech/gootify-releases/releases/latest">
@@ -38,7 +38,7 @@
 
 ## ✨ Tentang Gootify
 
-**Gootify** (`com.dirgatech.gootify`) adalah pemutar musik Android generasi baru yang dikembangkan oleh **[DirgaTech](https://dirgatech.id)**. Dirancang dengan perpaduan estetika **Material You**, **Liquid Glass**, dan **Dynamic Island 3D**, Gootify menghadirkan pengalaman streaming musik online yang mulus dan bebas gangguan, pemutaran file audio lokal, lirik sinkron multi-sumber dengan terjemahan, hingga fitur studio kreatif seperti **Pemisah Vokal & Instrumen**, **Poster Musik**, dan **Generator Video Lirik** langsung dari ponsel Anda.
+**Gootify** (`com.dirgatech.gootify`) adalah pemutar musik Android generasi baru yang dikembangkan oleh **[DirgaTech](https://dirgatech.id)**. Dirancang dengan perpaduan estetika **Material You**, **Liquid Glass (`GlassSurface`)**, **LockScreen Player + Karaoke**, **CanvasArt**, dan **Dynamic Island 3D**, Gootify menghadirkan pengalaman streaming musik online & offline yang mulus, lirik **Apple Music** & **Enhanced Lyrics** multi-sumber, **Listen Together Dual-Mode (Online + LAN Wi-Fi Lokal)**, hingga studio kreatif lengkap (**Pemisah Vokal & Instrumen**, **Poster Musik 3D / Foto Live / Video MP4**, dan **Generator Video Lirik Portrait 9:16 & Landscape 16:9**) langsung dari ponsel Anda.
 
 Repositori ini merupakan pusat distribusi resmi rilis APK **Gootify**, metadata **Auto-Updater** (`version.json`), dan aset lencana animasi level pendengar (`gif_transparan/`).
 
@@ -96,15 +96,22 @@ Repositori ini merupakan pusat distribusi resmi rilis APK **Gootify**, metadata 
 - **Offline Cache & Simpan ke Perangkat:** Simpan lagu untuk didengarkan secara offline di dalam aplikasi, atau ekspor audio ke penyimpanan perangkat (`Music/Gootify/`) lengkap dengan efek suara & pengaturan EQ yang aktif.
 
 ### 🎤 Lirik, Terjemahan & Studio Kreatif
-- **Lirik Sinkron Multi-Provider:** Mendukung lirik real-time per baris/kata dari berbagai penyedia lirik (*SimpMusic, LrcLib, BetterLyrics, KuGou, Musixmatch, Paxsenix*) dengan pengatur geser sinkronisasi (`Sync - / +`) dan tampilan **Lirik Penuh**.
+- **Tampilan Lirik Apple Music, Enhanced Lyrics & Multi-Provider:** Mendukung lirik real-time per baris/kata dari berbagai penyedia lirik (*SimpMusic, LrcLib, BetterLyrics, KuGou, Musixmatch, Paxsenix*) dengan pengatur geser sinkronisasi (`Sync - / +`), peningkatan kontras & keterbacaan `LyricsLine`, dan tampilan **Lirik Penuh**.
 - **Terjemahan Lirik:** Terjemahkan lirik lagu berbahasa asing langsung di layar pemutar.
 - **Pemisah Vokal & Instrumen (Vocal Remover):** Pisahkan jalur **Vokal** dan **Instrumen (Karaoke)** dari lagu yang sedang diputar dan simpan hasilnya langsung ke folder `Music/Gootify/`.
-- **Pembuat Poster Musik:** Desain kartu/poster musik estetik dari lagu favorit Anda (termasuk dukungan penghapusan latar belakang) untuk dibagikan ke media sosial.
-- **Generator Video Lirik (MP4):** Render video lirik animasi dengan lirik kinetik langsung di perangkat dan simpan ke galeri atau bagikan instan.
+- **Poster Studio Mode 1 & Mode 2 (Foto, Foto Live, & Video MP4):**
+  - **Mode 1 (Kolase 3 Lagu)** & **Mode 2 (Poster Foto 3D Semua Resolusi)** dengan pilihan tema kartu **Akrilik Klasik** dan **Glassmorphism Card** berlogo Gootify.
+  - Mendukung ekspor **Foto PNG**, **Foto Live (`MVIMG_Gootify_*.jpg` Motion Photo)** ke `Pictures/Gootify/`, serta **Video Poster MP4 (720p/1080p + Audio & Efek Lagu)** ke `Movies/Gootify/` lengkap dengan animasi 3D **Wave + Flipped**, **Flipped**, dan **Wave**.
+  - **Cutout AI Multi-Tier Presisi Tinggi:** Otomatis memisahkan subjek & latar belakang secara fleksibel melalui `remove.bg` API *(opsional)*, **BRIA RMBG-1.4 AI**, **iLoveIMG AI**, **BiRefNet AI**, hingga fallback offline **MLKit**.
+- **Generator Video Lirik (Portrait 9:16 & Landscape 16:9):**
+  - Mendukung format **Portrait 9:16** *(TikTok / Reels / Shorts)* sekaligus **Landscape 16:9**, dengan 5 model Portrait (*Kaset Klasik, Cinematic, Kartu Player, Vinyl Panggung, Minimalis*) ditambah template baru **LyricsCode** & **Cyber Orbit HUD** yang responsif di **Portrait maupun Landscape**.
+  - Dilengkapi 8 mode gerak **3D Smooth Float**, 4 latar belakang, 4 gaya font, pengaturan skala/posisi lirik, panduan *Safe Area*, sinkronisasi efek audio & EQ, serta disimpan ke `Movies/Gootify/`.
 
-### 🫧 Antarmuka Modern & Dynamic Island 3D
-- **Material You & Liquid Glass UI:** Tampilan gelap yang elegan dengan dukungan tema adaptif dinamis serta mode **Pure Black (AMOLED)**.
-- **Dynamic Island 3D Melayang:** Kapsul musik interaktif yang tetap tampil saat membuka layar utama atau aplikasi lain — tersedia dalam mode **Bola** (ring progres), **Kecil** (garis progres), dan **Sedang** (kontrol penuh) dengan pilihan tema **Normal** atau **Liquid Glass**.
+### 🫧 Antarmuka Modern, LockScreen & Dynamic Island 3D
+- **Material You, Liquid Glass & `GlassSurface`:** Tampilan gelap elegan dengan navigasi efek kaca *frosted*, warna adaptif dinamis, serta mode **Pure Black (AMOLED)**.
+- **Pemutar LockScreen & Karaoke:** Kontrol pemutar langsung dari layar kunci lengkap dengan lirik karaoke sinkron dan panduan izin overlay yang mudah.
+- **CanvasArt Video Latar:** Latar belakang video animasi pendek (**CanvasArt**) langsung di layar pemutar musik.
+- **Dynamic Island 3D Melayang:** Kapsul musik interaktif yang tetap tampil saat membuka layar utama atau aplikasi lain — tersedia dalam mode **Bola**, **Kecil**, dan **Sedang** dengan tema **Normal** atau **Liquid Glass**.
 - **5 Pilihan Widget Layar Utama:** *Music Player*, *Compact Square*, *Compact Wide*, *Liquid Glass (4×2)*, dan *Liquid Glass Pill (4×1)*.
 
 ### 🔥 Perjalanan Musik & Gamifikasi
@@ -117,13 +124,14 @@ Repositori ini merupakan pusat distribusi resmi rilis APK **Gootify**, metadata 
 - **Ringkasan Bulanan (Wrapped):** Ringkasan statistik lagu teratas, artis terfavorit, durasi mendengarkan, dan pembuatan playlist otomatis dengan artwork resmi **Gootify**.
 - **Profil & Statistik Lengkap:** Lacak total waktu dengar, total lagu, rekor harian/bulanan, serta kartu profil yang dapat dibagikan.
 
-### 🎙️ Kontrol Pintar, Integrasi & Utilitas
+### 🎙️ Kontrol Pintar, Listen Together Dual-Mode & Integrasi
+- **Listen Together Dual-Mode (Online + LAN):** Dengarkan musik bersama teman secara real-time lewat **Gootify Server (Online)** maupun mode **Gootify LAN (Wi-Fi Lokal)** tanpa server eksternal menggunakan WebSocket Ktor & penemuan ruangan otomatis (*NSD*).
+- **Spotify Dual-Provider & Session Backup:** Integrasi Spotify Dual-Provider beserta pencadangan sesi akun otomatis.
 - **Perintah Suara & Wake Word `"Hei Gootify"`:** Kendalikan pemutar lagu secara hands-free dengan deteksi kata aktivasi offline.
 - **Pengenalan Lagu Otomatis:** Identifikasi judul & artis dari lagu yang sedang terdengar di sekitar Anda melalui sidik jari audio dan lihat riwayat pencariannya.
 - **Import Playlist Instan:** Impor daftar putar dari tautan layanan musik populer maupun file **CSV** langsung ke pustaka Anda.
-- **Dengarkan Bersama (Listen Together):** Buat atau gabung ruang mendengarkan musik bersama teman secara real-time.
 - **Integrasi Ekosistem:** Dukungan **Discord Rich Presence**, scrobbling **Last.fm**, **Alarm Musik**, deep link `gootify://`, serta **Android TV**.
-- **Backup, Restore & Auto-Update:** Cadangkan seluruh database, playlist, pengaturan, dan statistik perjalanan musik (`.backup` / `.json`), serta terima notifikasi pembaruan otomatis resmi dari repositori ini.
+- **Backup, Restore & Auto-Update:** Cadangkan seluruh database, playlist, pengaturan, sesi, dan statistik perjalanan musik (`.backup` / `.json`), serta terima notifikasi pembaruan otomatis resmi dari repositori ini.
 
 ---
 
@@ -181,6 +189,15 @@ Repositori ini merupakan pusat distribusi resmi rilis APK **Gootify**, metadata 
 </details>
 
 <details>
+<summary><b>Catatan Rilis Resmi — v3.2.7</b></summary>
+
+- Menambahkan mode **Portrait 9:16** untuk Video Lirik (TikTok / Reels / Shorts) sambil mempertahankan mode **Landscape 16:9**.
+- 5 model tampilan Portrait: **Kaset Klasik**, **Cinematic**, **Kartu Player**, **Vinyl Panggung**, dan **Minimalis**.
+- Pilihan latar belakang (Hitam, Blur Sampul, Gradasi, Aurora), 4 gaya font, pengatur ukuran & posisi vertikal lirik, panduan *Safe Area*, serta pratinjau layar penuh.
+
+</details>
+
+<details>
 <summary><b>Catatan Rilis Resmi — v3.2.6 (Klik untuk membuka)</b></summary>
 
 - Cover **Ringkasan (Wrapped)** baru berlogo resmi **Gootify**, bulan & tahun dinamis mengikuti bulan sebelumnya, dan penyimpanan cover permanen di penyimpanan internal aplikasi.
@@ -197,8 +214,10 @@ Repositori ini merupakan pusat distribusi resmi rilis APK **Gootify**, metadata 
 
 - **Apakah Gootify membutuhkan layanan Google (GMS)?**
   Tidak. Build rilis ini merupakan varian **FOSS Universal** yang dapat berjalan lancar di perangkat Android standar maupun tanpa layanan Google.
-- **Di mana file lagu atau hasil Vocal Remover yang disimpan ke perangkat berada?**
-  Semua file audio yang Anda simpan akan masuk ke folder publik **`Music/Gootify/`** pada penyimpanan internal perangkat.
+- **Di mana file lagu, poster, atau video lirik yang disimpan ke perangkat berada?**
+  - Audio & hasil Vocal Remover disimpan ke **`Music/Gootify/`**.
+  - Poster PNG & **Foto Live** (`MVIMG_Gootify_*.jpg`) disimpan ke **`Pictures/Gootify/`**.
+  - **Video Lirik** & **Video Poster** (`.mp4`) disimpan ke **`Movies/Gootify/`**.
 - **Bagaimana cara mengecek pembaruan di dalam aplikasi?**
   Masuk ke **Pengaturan → Pembaruan** untuk memeriksa pembaruan secara manual, atau biarkan pemeriksaan otomatis berjalan saat aplikasi dibuka.
 
