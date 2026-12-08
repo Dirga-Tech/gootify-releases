@@ -25,7 +25,7 @@
 </p>
 
 <h3>
-  <a href="https://github.com/Dirga-Tech/gootify-releases/releases/latest">⬇️ Unduh APK Terbaru (v3.5.0)</a>
+  <a href="https://github.com/Dirga-Tech/gootify-releases/releases/latest">⬇️ Unduh APK Terbaru (v3.5.1)</a>
   &nbsp;&nbsp;•&nbsp;&nbsp;
   <a href="https://github.com/Dirga-Tech/gootify-releases/releases">📦 Semua Rilis &amp; Changelog</a>
   &nbsp;&nbsp;•&nbsp;&nbsp;
@@ -129,14 +129,14 @@ Repositori ini merupakan pusat distribusi resmi rilis APK **Gootify**, metadata 
 
 ## 📥 Cara Instalasi & Pembaruan
 
-1. Unduh file **`Gootify-3.5.0.apk`** dari halaman **[Rilis Terbaru](https://github.com/Dirga-Tech/gootify-releases/releases/latest)**.
+1. Unduh file **`Gootify-3.5.1.apk`** dari halaman **[Rilis Terbaru](https://github.com/Dirga-Tech/gootify-releases/releases/latest)**.
 2. Buka file APK pada perangkat Android Anda. Jika diminta, aktifkan izin **Instal aplikasi tidak dikenal** (*Install unknown apps*) untuk browser atau pengelola file Anda.
 3. Ketuk **Instal** lalu buka **Gootify**.
 4. Ke depannya, Anda tidak perlu mengecek manual — Gootify dilengkapi fitur **Auto-Update** yang akan memberi tahu saat versi terbaru tersedia.
 
 > **Catatan Pembaruan:**
-> - Pengguna **v3.2.5** ke atas dapat langsung memasang APK **v3.5.0** di atas aplikasi yang sudah terinstal (seluruh data, playlist, dan statistik tetap aman).
-> - Jika Anda masih menggunakan versi lawas **v1.0.0**, lakukan **Backup** di *Pengaturan → Cadangkan & Pulihkan*, hapus versi lama, instal **v3.5.0**, lalu **Restore** data Anda.
+> - Pengguna **v3.2.5** ke atas dapat langsung memasang APK **v3.5.1** di atas aplikasi yang sudah terinstal (seluruh data, playlist, dan statistik tetap aman).
+> - Jika Anda masih menggunakan versi lawas **v1.0.0**, lakukan **Backup** di *Pengaturan → Cadangkan & Pulihkan*, hapus versi lama, instal **v3.5.1**, lalu **Restore** data Anda.
 
 ---
 
@@ -146,12 +146,12 @@ Repositori ini merupakan pusat distribusi resmi rilis APK **Gootify**, metadata 
 | :--- | :--- |
 | **Nama Aplikasi** | Gootify |
 | **Package ID** | `com.dirgatech.gootify` |
-| **Versi Rilis Saat Ini** | `v3.5.0` (`versionCode: 350`) |
+| **Versi Rilis Saat Ini** | `v3.5.1` (`versionCode: 351`) |
 | **Minimum Android** | Android 7.0 Nougat (API 24) |
 | **Target SDK** | Android 16 (API 36) |
 | **Arsitektur** | Universal (`arm64-v8a` & `armeabi-v7a`) |
-| **Ukuran APK** | `~40.2 MB` (`42.115.714` bytes) |
-| **SHA-256 APK (`v3.5.0`)** | `fba3ddf34b9256ac28ea101fd1130a2d97550eb090f418bd87abed20afc87ad7` |
+| **Ukuran APK** | `~40.2 MB` (`42.115.602` bytes) |
+| **SHA-256 APK (`v3.5.1`)** | `4142c69e86432499abf15ec95ba41e58e68f42fc6ab0f676fbbc39be3c4215c7` |
 | **Signer Certificate** | `CN=Gootify, OU=Dev, O=DirgaTech, L=Indonesia, ST=Indonesia, C=ID` |
 | **SHA-256 Certificate** | `8ffb0ea999f87bcd122703ad7f77840adb948a705e8df657b6919c29da402f87` |
 
@@ -160,6 +160,14 @@ Repositori ini merupakan pusat distribusi resmi rilis APK **Gootify**, metadata 
 ## 📋 Catatan Rilis & Tanya Jawab
 
 <details open>
+<summary><b>Catatan Rilis Resmi — v3.5.1 (Klik untuk membuka/menutup)</b></summary>
+
+- **Hotfix Crash Bitmap:** Memperbaiki crash `Canvas: trying to use a recycled bitmap` pada Coil `AsyncImagePainter` setelah ekspor Video Lirik dengan menggunakan salinan bitmap terpisah di `LyricVideoShareUtils.loadCoverBitmap` serta menghapus pemanggilan `.recycle()` agresif pada bitmap cache/drawable di `LyricVideoShareUtils` dan `LyricVideoRenderer`.
+- Tetap mencakup seluruh fitur baru **v3.5.0** (LockScreen Player, CanvasArt, Spotify Dual-Provider & Session Backup, Apple Music & Enhanced Lyrics, Video Lirik Portrait & Landscape `LyricsCode` + `Cyber Orbit HUD`, Listen Together Dual-Mode, Poster Studio Mode 2 Live/Video + Glassmorphism, dan Pemisah Vokal).
+
+</details>
+
+<details>
 <summary><b>Catatan Rilis Resmi — v3.5.0 (Klik untuk membuka/menutup)</b></summary>
 
 - **Pemutar LockScreen & CanvasArt:** Pemutar layar kunci penuh dengan lirik karaoke & dialog izin overlay, serta latar video **CanvasArt** di layar pemutar.
@@ -215,6 +223,6 @@ gootify-releases/
 <div align="center">
 
 Dikembangkan dengan penuh dedikasi oleh **[DirgaTech](https://dirgatech.id)**  
-[⬇️ Unduh Gootify v3.5.0](https://github.com/Dirga-Tech/gootify-releases/releases/latest) • [🌐 dirgatech.id](https://dirgatech.id)
+[⬇️ Unduh Gootify v3.5.1](https://github.com/Dirga-Tech/gootify-releases/releases/latest) • [🌐 dirgatech.id](https://dirgatech.id)
 
 </div>

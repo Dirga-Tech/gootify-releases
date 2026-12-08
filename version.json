@@ -1,6 +1,6 @@
 {
-  "versionCode": 350,
-  "versionName": "3.5.0",
-  "url": "https://github.com/Dirga-Tech/gootify-releases/releases/download/v3.5.0/Gootify-3.5.0.apk",
-  "changelog": "• Pembaruan Gootify v3.5.0 by DirgaTech (Sinkronisasi Beatles v3.5.0)\n• Pemutar LockScreen dengan lirik karaoke & kontrol cepat (beserta dialog izin overlay)\n• CanvasArt video animasi di pemutar, integrasi Spotify Dual-Provider & Session Backup\n• Tampilan lirik Apple Music & Enhanced Lyrics + peningkatan keterbacaan teks lirik\n• 2 template baru Video Lirik: LyricsCode & Cyber Orbit HUD (mendukung Portrait 9:16 dan Landscape 16:9), 8 mode 3D Smooth Float, serta seluruh 5 model Portrait lama tetap dipertahankan\n• Listen Together Dual-Mode: mode Online (Gootify Server) tetap ada ditambah mode Gootify LAN (Wi-Fi Lokal via NSD)\n• Poster Studio Mode 2 baru: tema kartu Glassmorphism Card, ekspor Foto Live (Motion Photo) & Video Poster MP4 (720p/1080p + audio lagu), animasi Wave/Flipped 3D, dan cutout AI multi-tier (remove.bg opsional, BRIA RMBG-1.4, iLoveIMG, BiRefNet, MLKit)\n• Fitur bawaan Pemisah Vokal & Instrumen tetap dipertahankan dan diperbaiki"
+  "versionCode": 351,
+  "versionName": "3.5.1",
+  "url": "https://github.com/Dirga-Tech/gootify-releases/releases/download/v3.5.1/Gootify-3.5.1.apk",
+  "changelog": "• Hotfix Gootify v3.5.1 by DirgaTech\n• Perbaikan crash \"Canvas: trying to use a recycled bitmap\" pada Coil AsyncImage setelah ekspor Video Lirik atau pelepasan renderer (LyricVideoShareUtils & LyricVideoRenderer)\n• Memuat seluruh fitur v3.5.0: LockScreen Player + Lirik Karaoke, CanvasArt, Spotify Dual-Provider & Session Backup, Apple Music / Enhanced Lyrics, Video Lirik Portrait 9:16 & Landscape 16:9 (LyricsCode & Cyber Orbit HUD), Listen Together Dual-Mode (Online + LAN), Poster Studio Mode 2 (Glassmorphism, Foto Live, Video MP4 + Musik), serta Pemisah Vokal"
 }
