@@ -1,6 +1,6 @@
 {
-  "versionCode": 327,
-  "versionName": "3.2.7",
-  "url": "https://github.com/Dirga-Tech/gootify-releases/releases/download/v3.2.7/Gootify-3.2.7.apk",
-  "changelog": "• Pembaruan Gootify v3.2.7 by DirgaTech\n• Tambahan mode Portrait 9:16 untuk Video Lirik (TikTok / Shorts / Reels) sambil mempertahankan mode Landscape 16:9\n• 5 model tampilan Portrait: Kaset Klasik, Cinematic, Kartu Player, Vinyl Panggung, dan Minimalis\n• Pilihan latar belakang (Hitam, Blur Sampul, Gradasi, Aurora), 4 gaya font, ukuran & posisi vertikal lirik, serta panduan Area Aman & pratinjau layar penuh"
+  "versionCode": 350,
+  "versionName": "3.5.0",
+  "url": "https://github.com/Dirga-Tech/gootify-releases/releases/download/v3.5.0/Gootify-3.5.0.apk",
+  "changelog": "• Pembaruan Gootify v3.5.0 by DirgaTech (Sinkronisasi Beatles v3.5.0)\n• Pemutar LockScreen dengan lirik karaoke & kontrol cepat (beserta dialog izin overlay)\n• CanvasArt video animasi di pemutar, integrasi Spotify Dual-Provider & Session Backup\n• Tampilan lirik Apple Music & Enhanced Lyrics + peningkatan keterbacaan teks lirik\n• 2 template baru Video Lirik: LyricsCode & Cyber Orbit HUD (mendukung Portrait 9:16 dan Landscape 16:9), 8 mode 3D Smooth Float, serta seluruh 5 model Portrait lama tetap dipertahankan\n• Listen Together Dual-Mode: mode Online (Gootify Server) tetap ada ditambah mode Gootify LAN (Wi-Fi Lokal via NSD)\n• Poster Studio Mode 2 baru: tema kartu Glassmorphism Card, ekspor Foto Live (Motion Photo) & Video Poster MP4 (720p/1080p + audio lagu), animasi Wave/Flipped 3D, dan cutout AI multi-tier (remove.bg opsional, BRIA RMBG-1.4, iLoveIMG, BiRefNet, MLKit)\n• Fitur bawaan Pemisah Vokal & Instrumen tetap dipertahankan dan diperbaiki"
 }

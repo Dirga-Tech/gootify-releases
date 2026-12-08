@@ -25,7 +25,7 @@
 </p>
 
 <h3>
-  <a href="https://github.com/Dirga-Tech/gootify-releases/releases/latest">⬇️ Unduh APK Terbaru (v3.2.6)</a>
+  <a href="https://github.com/Dirga-Tech/gootify-releases/releases/latest">⬇️ Unduh APK Terbaru (v3.5.0)</a>
   &nbsp;&nbsp;•&nbsp;&nbsp;
   <a href="https://github.com/Dirga-Tech/gootify-releases/releases">📦 Semua Rilis &amp; Changelog</a>
   &nbsp;&nbsp;•&nbsp;&nbsp;
@@ -129,14 +129,14 @@ Repositori ini merupakan pusat distribusi resmi rilis APK **Gootify**, metadata 
 
 ## 📥 Cara Instalasi & Pembaruan
 
-1. Unduh file **`Gootify-3.2.6.apk`** dari halaman **[Rilis Terbaru](https://github.com/Dirga-Tech/gootify-releases/releases/latest)**.
+1. Unduh file **`Gootify-3.5.0.apk`** dari halaman **[Rilis Terbaru](https://github.com/Dirga-Tech/gootify-releases/releases/latest)**.
 2. Buka file APK pada perangkat Android Anda. Jika diminta, aktifkan izin **Instal aplikasi tidak dikenal** (*Install unknown apps*) untuk browser atau pengelola file Anda.
 3. Ketuk **Instal** lalu buka **Gootify**.
 4. Ke depannya, Anda tidak perlu mengecek manual — Gootify dilengkapi fitur **Auto-Update** yang akan memberi tahu saat versi terbaru tersedia.
 
 > **Catatan Pembaruan:**
-> - Pengguna **v3.2.5** ke atas dapat langsung memasang APK **v3.2.6** di atas aplikasi yang sudah terinstal (seluruh data, playlist, dan statistik tetap aman).
-> - Jika Anda masih menggunakan versi lawas **v1.0.0**, lakukan **Backup** di *Pengaturan → Cadangkan & Pulihkan*, hapus versi lama, instal **v3.2.6**, lalu **Restore** data Anda.
+> - Pengguna **v3.2.5** ke atas dapat langsung memasang APK **v3.5.0** di atas aplikasi yang sudah terinstal (seluruh data, playlist, dan statistik tetap aman).
+> - Jika Anda masih menggunakan versi lawas **v1.0.0**, lakukan **Backup** di *Pengaturan → Cadangkan & Pulihkan*, hapus versi lama, instal **v3.5.0**, lalu **Restore** data Anda.
 
 ---
 
@@ -146,18 +146,31 @@ Repositori ini merupakan pusat distribusi resmi rilis APK **Gootify**, metadata 
 | :--- | :--- |
 | **Nama Aplikasi** | Gootify |
 | **Package ID** | `com.dirgatech.gootify` |
-| **Versi Rilis Saat Ini** | `v3.2.6` (`versionCode: 326`) |
+| **Versi Rilis Saat Ini** | `v3.5.0` (`versionCode: 350`) |
 | **Minimum Android** | Android 7.0 Nougat (API 24) |
 | **Target SDK** | Android 16 (API 36) |
 | **Arsitektur** | Universal (`arm64-v8a` & `armeabi-v7a`) |
-| **Ukuran APK** | `~39.9 MB` (`41.818.066` bytes) |
-| **SHA-256 APK (`v3.2.6`)** | `9631367c31708c66f4b7a4f6fb600e371aafa85106f550f8a6c2dc47714d9769` |
+| **Ukuran APK** | `~40.2 MB` (`42.115.714` bytes) |
+| **SHA-256 APK (`v3.5.0`)** | `fba3ddf34b9256ac28ea101fd1130a2d97550eb090f418bd87abed20afc87ad7` |
 | **Signer Certificate** | `CN=Gootify, OU=Dev, O=DirgaTech, L=Indonesia, ST=Indonesia, C=ID` |
 | **SHA-256 Certificate** | `8ffb0ea999f87bcd122703ad7f77840adb948a705e8df657b6919c29da402f87` |
 
 ---
 
 ## 📋 Catatan Rilis & Tanya Jawab
+
+<details open>
+<summary><b>Catatan Rilis Resmi — v3.5.0 (Klik untuk membuka/menutup)</b></summary>
+
+- **Pemutar LockScreen & CanvasArt:** Pemutar layar kunci penuh dengan lirik karaoke & dialog izin overlay, serta latar video **CanvasArt** di layar pemutar.
+- **Lirik & UI Glass:** Pembaruan tampilan lirik **Apple Music** & **Enhanced Lyrics**, keterbacaan/kontras **LyricsLine**, serta navigasi efek kaca **GlassSurface**.
+- **Spotify Dual-Provider & Session Backup:** Dukungan dual-provider Spotify dan cadangan sesi akun otomatis.
+- **Video Lirik Portrait 9:16 & Landscape 16:9:** Template baru **LyricsCode** dan **Cyber Orbit HUD** kini hadir untuk mode **Portrait 9:16** maupun **Landscape 16:9**, 8 mode **3D Smooth Float**, plus seluruh 5 model Portrait bawaan Gootify tetap dipertahankan.
+- **Listen Together Dual-Mode:** Mode Online **Gootify Server** tetap dipertahankan berdampingan dengan **Gootify LAN (Wi-Fi Lokal)** lewat Ktor WebSocket & NSD discovery.
+- **Poster Studio Mode 2 Upgrades:** Tema **Glassmorphism Card**, ekspor **Foto Live (Motion Photo)** & **Video Poster MP4 (720p/1080p + audio lagu + efek audio)**, animasi 3D **Wave / Flipped**, dan cutout AI multi-tier (`remove.bg` API key opsional, `BRIA RMBG-1.4`, `iLoveIMG`, `BiRefNet`, `MLKit`).
+- **Fitur Bawaan Tetap Utuh:** Pemisah Vokal & Instrumen (`RemoveMusicVocalRemover`) tetap dipertahankan dengan perbaikan proteksi.
+
+</details>
 
 <details>
 <summary><b>Catatan Rilis Resmi — v3.2.6 (Klik untuk membuka)</b></summary>
@@ -202,6 +215,6 @@ gootify-releases/
 <div align="center">
 
 Dikembangkan dengan penuh dedikasi oleh **[DirgaTech](https://dirgatech.id)**  
-[⬇️ Unduh Gootify v3.2.6](https://github.com/Dirga-Tech/gootify-releases/releases/latest) • [🌐 dirgatech.id](https://dirgatech.id)
+[⬇️ Unduh Gootify v3.5.0](https://github.com/Dirga-Tech/gootify-releases/releases/latest) • [🌐 dirgatech.id](https://dirgatech.id)
 
 </div>
