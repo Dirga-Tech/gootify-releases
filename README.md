@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.png" alt="Gootify Banner v3.5.2 by DirgaTech" width="100%" />
+<img src="assets/banner.png" alt="Gootify Banner v3.5.3 by DIRGA TECH" width="100%" />
 
 <br />
 <br />
@@ -11,10 +11,10 @@
 
 <p>
   <a href="https://github.com/Dirga-Tech/gootify-releases/releases/latest">
-    <img src="https://img.shields.io/badge/Versi-v3.5.2-00C9A7?style=for-the-badge&logo=android&logoColor=white" alt="Versi v3.5.2" />
+    <img src="https://img.shields.io/badge/Versi-v3.5.3-00C9A7?style=for-the-badge&logo=android&logoColor=white" alt="Versi v3.5.3" />
   </a>
-  <a href="https://github.com/Dirga-Tech/gootify-releases/releases/download/v3.5.2/Gootify-3.5.2.apk">
-    <img src="https://img.shields.io/badge/Download-APK%20(41.1%20MB)-0091EA?style=for-the-badge&logo=google-play&logoColor=white" alt="Download APK v3.5.2" />
+  <a href="https://github.com/Dirga-Tech/gootify-releases/releases/download/v3.5.3/Gootify-3.5.3.apk">
+    <img src="https://img.shields.io/badge/Download-APK%20(41.1%20MB)-0091EA?style=for-the-badge&logo=google-play&logoColor=white" alt="Download APK v3.5.3" />
   </a>
   <img src="https://img.shields.io/badge/Android-7.0%2B%20(API%2024--36)-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Android 7.0+" />
   <img src="https://img.shields.io/badge/Arsitektur-Universal%20ARM64%20%2F%20ARMv7-3D5AFE?style=for-the-badge" alt="Universal ARM64 ARMv7" />
@@ -24,11 +24,11 @@
 </p>
 
 <p>
-  <a href="https://github.com/Dirga-Tech/gootify-releases/releases/download/v3.5.2/Gootify-3.5.2.apk">
-    <strong>⬇️ Download Gootify v3.5.2 APK</strong>
+  <a href="https://github.com/Dirga-Tech/gootify-releases/releases/download/v3.5.3/Gootify-3.5.3.apk">
+    <strong>⬇️ Download Gootify v3.5.3 APK</strong>
   </a>
   &nbsp;•&nbsp;
-  <a href="#apa-yang-baru-di-v352">✨ Yang Baru di v3.5.2</a>
+  <a href="#apa-yang-baru-di-v353--v352">✨ Yang Baru</a>
   &nbsp;•&nbsp;
   <a href="#tampilan-aplikasi">📱 Tampilan</a>
   &nbsp;•&nbsp;
@@ -41,13 +41,17 @@
 
 ## Ringkasan Eksekutif
 
-**Gootify v3.5.2** (dikembangkan oleh **DirgaTech**) menghadirkan pengalaman hiburan all-in-one generasi terbaru di Android: pemutaran musik berkualitas tinggi tanpa iklan, pemisahan vokal AI (**Vocal Remover 2-Track**), pembuat **Video Lirik Portrait 9:16** &amp; **Poster Studio Live Motion**, **Mode Baca Komik/Webtoon 8 Server**, fitur **Belajar Chord Gitar &amp; Piano berbasis DSP**, **14 Tema Bergaya WCAG 2.1**, **15 Ikon Aplikasi HD bertema Gootify**, serta **Font Store Global**.
+**Gootify v3.5.3** (dikembangkan oleh **DIRGA TECH**) menghadirkan pengalaman hiburan all-in-one generasi terbaru di Android: pemutaran musik berkualitas tinggi tanpa iklan, pemisahan vokal AI (**Vocal Remover 2-Track**), pembuat **Video Lirik Portrait 9:16** &amp; **Poster Studio Live Motion**, **Mode Baca Komik/Webtoon 8 Server**, fitur **Belajar Chord Gitar &amp; Piano berbasis DSP**, **14 Tema Bergaya WCAG 2.1**, **15 Ikon Aplikasi HD bertema Gootify**, serta **Font Store Global**.
 
-Seluruh pembaruan terbaru diterapkan secara aditif tanpa menghapus satu pun fitur eksklusif Gootify yang sudah ada (Vocal Remover Dual-Stem, Portrait 9:16 5 Template, Listen Together Dual-Mode Server + LAN Wi-Fi, Login Spotify Dual-Provider, dan Voice Wake Word `"Hei Gootify"`).
+Seluruh pembaruan terbaru diterapkan secara aditif tanpa menghapus satu pun fitur eksklusif Gootify yang sudah ada (Vocal Remover Dual-Stem, Portrait 9:16 5 Template, Listen Together Dual-Mode Server + LAN Wi-Fi, Login Spotify Dual-Provider, dan Voice Wake Word `"Hei Gootify"`). Halaman **Tentang Developer** kini juga dirancang ulang sepenuhnya untuk Gootify (**Powered by DIRGA TECH**) dan bebas crash.
 
 ---
 
-## Apa yang Baru di v3.5.2
+## Apa yang Baru di v3.5.3 &amp; v3.5.2
+
+### Pembaruan Terbaru (`v3.5.3`)
+- **Perbaikan Crash Menu Tentang Developer:** Menghilangkan pemanggilan ikon adaptif di Compose (`R.mipmap.ic_launcher`) yang sebelumnya menyebabkan crash saat membuka menu Tentang Developer di Android 8+, sekaligus melindunginya dengan handler tautan aman.
+- **Rombak Desain Halaman Tentang Gootify (`Powered by DIRGA TECH`):** Tampilan modern Material 3 dengan identitas resmi Gootify, **Website:** `dirgatech.id`, **Email:** `developer@dirgatech.id`, dan **WhatsApp:** `+62 813-4851-3017` lengkap dengan tombol salin cepat.
 
 ### Fitur &amp; Engine Baru
 - **Mode Baca Komik &amp; Webtoon Multi-Server (`Servers 1–8` + Offline Reader)**
@@ -134,14 +138,14 @@ Seluruh pembaruan terbaru diterapkan secara aditif tanpa menghapus satu pun fitu
 
 ## Spesifikasi Teknis &amp; Verifikasi
 
-| Parameter | Nilai Terverifikasi (`v3.5.2`) |
+| Parameter | Nilai Terverifikasi (`v3.5.3`) |
 | --- | --- |
 | **Application ID** | `com.dirgatech.gootify` |
-| **Versi Aplikasi** | `3.5.2` (`versionCode: 352`) |
+| **Versi Aplikasi** | `3.5.3` (`versionCode: 353`) |
 | **Minimum / Target SDK** | Android 7.0 (API 24) — Android 16 (API 36) |
 | **ABI / Arsitektur Native** | Universal (`arm64-v8a`, `armeabi-v7a`) |
-| **Ukuran APK** | `43.128.307` byte (~41,13 MiB) |
-| **SHA-256 APK (`Gootify-3.5.2.apk`)** | `8581aa5da5545b732209736e9ada4724671c2b9d1ee29a0b115189be4468090b` |
+| **Ukuran APK** | `43.128.919` byte (~41,13 MiB) |
+| **SHA-256 APK (`Gootify-3.5.3.apk`)** | `16e7402936505cd73aa33a4eb0fde8363a77706778056259e24f7434d82f372b` |
 | **SHA-256 Sertifikat Rilis (v2)** | `8ffb0ea999f87bcd122703ad7f77840adb948a705e8df657b6919c29da402f87` |
 | **Pemilik Sertifikat (`DN`)** | `CN=Gootify, OU=Dev, O=DirgaTech, L=Indonesia, ST=Indonesia, C=ID` |
 | **OTA Update Endpoint** | [`version.json`](https://raw.githubusercontent.com/Dirga-Tech/gootify-releases/main/version.json) |
@@ -151,7 +155,15 @@ Seluruh pembaruan terbaru diterapkan secara aditif tanpa menghapus satu pun fitu
 ## Riwayat Rilis
 
 <details open>
-<summary><strong>v3.5.2 — Update Besar Fitur &amp; Optimasi (Terbaru)</strong></summary>
+<summary><strong>v3.5.3 — Perbaikan Crash &amp; Rombak Halaman Tentang Developer (Terbaru)</strong></summary>
+
+- Memperbaiki crash saat membuka **Tentang Developer** dengan mengganti resource ikon ke `app_logo` VectorDrawable serta menambahkan pelindung URI aman.
+- Merombak tampilan **Tentang Gootify** menjadi **Powered by DIRGA TECH**, lengkap dengan kontak resmi **Website (`dirgatech.id`)**, **Email (`developer@dirgatech.id`)**, dan **WhatsApp (`+62 813-4851-3017`)**.
+
+</details>
+
+<details>
+<summary><strong>v3.5.2 — Update Besar Fitur &amp; Optimasi</strong></summary>
 
 - Menambahkan **Mode Baca Komik/Webtoon Multi-Server (8 server + offline)**.
 - Menambahkan **Belajar Chord Gitar &amp; Piano DSP** lengkap dengan penyelarasan lirik.
@@ -184,7 +196,7 @@ Seluruh pembaruan terbaru diterapkan secara aditif tanpa menghapus satu pun fitu
 ```text
 Dirga-Tech/gootify-releases/
 ├── assets/
-│   ├── banner.png            # Banner resmi Gootify v3.5.2 DirgaTech
+│   ├── banner.png            # Banner resmi Gootify v3.5.3 DIRGA TECH
 │   └── screenshots/          # 8 tangkapan layar fitur antarmuka
 ├── gif_transparan/           # Aset animasi transparan Level 1-10 (loop & up)
 ├── README.md                 # Dokumentasi & etalase rilis resmi
@@ -193,6 +205,15 @@ Dirga-Tech/gootify-releases/
 
 ---
 
+## Kontak Resmi Developer
+
+- **Developer:** **DIRGA TECH** (`Powered by DIRGA TECH`)
+- **Website:** https://dirgatech.id
+- **Email:** developer@dirgatech.id
+- **WhatsApp:** +62 813-4851-3017
+
+---
+
 <div align="center">
-  <sub>Dikembangkan dan dikelola oleh <strong>DirgaTech</strong> • Distribusi Rilis Resmi <a href="https://github.com/Dirga-Tech/gootify-releases">Dirga-Tech/gootify-releases</a></sub>
+  <sub>Dikembangkan dan dikelola oleh <strong>DIRGA TECH</strong> • Distribusi Rilis Resmi <a href="https://github.com/Dirga-Tech/gootify-releases">Dirga-Tech/gootify-releases</a></sub>
 </div>
