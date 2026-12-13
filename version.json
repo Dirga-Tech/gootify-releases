@@ -1,6 +1,6 @@
 {
-  "versionCode": 351,
-  "versionName": "3.5.1",
-  "url": "https://github.com/Dirga-Tech/gootify-releases/releases/download/v3.5.1/Gootify-3.5.1.apk",
-  "changelog": "• Hotfix Gootify v3.5.1 by DirgaTech\n• Perbaikan crash \"Canvas: trying to use a recycled bitmap\" pada Coil AsyncImage setelah ekspor Video Lirik atau pelepasan renderer (LyricVideoShareUtils & LyricVideoRenderer)\n• Memuat seluruh fitur v3.5.0: LockScreen Player + Lirik Karaoke, CanvasArt, Spotify Dual-Provider & Session Backup, Apple Music / Enhanced Lyrics, Video Lirik Portrait 9:16 & Landscape 16:9 (LyricsCode & Cyber Orbit HUD), Listen Together Dual-Mode (Online + LAN), Poster Studio Mode 2 (Glassmorphism, Foto Live, Video MP4 + Musik), serta Pemisah Vokal"
+  "versionCode": 352,
+  "versionName": "3.5.2",
+  "url": "https://github.com/Dirga-Tech/gootify-releases/releases/download/v3.5.2/Gootify-3.5.2.apk",
+  "changelog": "• Update Besar Gootify v3.5.2 by DirgaTech\n• Fitur Baru: Mode Baca Komik & Webtoon Multi-Server (8 Server aktif) dengan dukungan unduhan offline\n• Fitur Baru: Belajar Chord Gitar & Piano DSP dengan penyelarasan lirik & diagram chord interaktif\n• Fitur Baru: 14 Tema Bergaya (WCAG 2.1 + partikel latar) & 15 Ikon Aplikasi HD Gootify di Home Screen\n• Fitur Baru: Font Store Global untuk mengganti font antarmuka, poster, dan eksportir video lirik\n• Fitur Baru: Misi Harian EXP Level 1-10, Api Streak 3-Lidah 3D baru, & pengalih bahasa Aplikasi (ID/EN)\n• Pembaruan Poster Studio Mode 2 HD/FHD & Live Photo Motion Video\n• Pembaruan Video Lirik: Bebas batas durasi 180 detik & pemilih baris lirik untuk langsung lompat ke Reff\n• Optimasi startup, navigasi, konsumsi baterai idle, serta menjaga seluruh fitur eksklusif Gootify (Vocal Remover AI 2-Track, Video Lirik Portrait 9:16, Listen Together Dual-Mode, Login Spotify Dual-Provider)"
 }

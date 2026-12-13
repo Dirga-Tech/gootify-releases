@@ -1,247 +1,198 @@
 <div align="center">
 
-<a href="https://github.com/Dirga-Tech/gootify-releases/releases/latest">
-  <img src="assets/banner.png" alt="Gootify — Pemutar Musik Android Generasi Baru by DirgaTech" width="100%" />
-</a>
+<img src="assets/banner.png" alt="Gootify Banner v3.5.2 by DirgaTech" width="100%" />
 
-<br /><br />
+<br />
+<br />
 
 # Gootify
 
-**Pemutar Musik Android Modern dengan Liquid Glass UI, LockScreen Player, CanvasArt, Video Lirik 9:16 & 16:9, Poster 3D Live, Listen Together Online & LAN, & Vocal Remover**
+**Streaming Musik Hi-Res, AI Vocal Remover, Mode Baca Komik &amp; Belajar Chord dalam Satu Aplikasi**
 
 <p>
   <a href="https://github.com/Dirga-Tech/gootify-releases/releases/latest">
-    <img src="https://img.shields.io/github/v/release/Dirga-Tech/gootify-releases?label=Versi%20Terbaru&color=00C9A7&style=for-the-badge" alt="Versi Terbaru" />
+    <img src="https://img.shields.io/badge/Versi-v3.5.2-00C9A7?style=for-the-badge&logo=android&logoColor=white" alt="Versi v3.5.2" />
   </a>
-  <a href="https://github.com/Dirga-Tech/gootify-releases/releases">
-    <img src="https://img.shields.io/github/downloads/Dirga-Tech/gootify-releases/total?label=Total%20Unduhan&color=0091EA&style=for-the-badge" alt="Total Unduhan" />
+  <a href="https://github.com/Dirga-Tech/gootify-releases/releases/download/v3.5.2/Gootify-3.5.2.apk">
+    <img src="https://img.shields.io/badge/Download-APK%20(41.1%20MB)-0091EA?style=for-the-badge&logo=google-play&logoColor=white" alt="Download APK v3.5.2" />
   </a>
-  <img src="https://img.shields.io/badge/Android-7.0%2B%20(API%2024)-3D5AFE?style=for-the-badge&logo=android&logoColor=white" alt="Android 7.0+" />
-  <img src="https://img.shields.io/badge/Arsitektur-ARM64%20%26%20ARMv7-1E293B?style=for-the-badge" alt="ARM64 & ARMv7" />
+  <img src="https://img.shields.io/badge/Android-7.0%2B%20(API%2024--36)-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Android 7.0+" />
+  <img src="https://img.shields.io/badge/Arsitektur-Universal%20ARM64%20%2F%20ARMv7-3D5AFE?style=for-the-badge" alt="Universal ARM64 ARMv7" />
   <a href="https://dirgatech.id">
-    <img src="https://img.shields.io/badge/By-DirgaTech-0E131F?style=for-the-badge" alt="DirgaTech" />
+    <img src="https://img.shields.io/badge/Developer-DirgaTech-12192A?style=for-the-badge" alt="DirgaTech" />
   </a>
 </p>
 
-<h3>
-  <a href="https://github.com/Dirga-Tech/gootify-releases/releases/latest">⬇️ Unduh APK Terbaru (v3.5.1)</a>
-  &nbsp;&nbsp;•&nbsp;&nbsp;
-  <a href="https://github.com/Dirga-Tech/gootify-releases/releases">📦 Semua Rilis &amp; Changelog</a>
-  &nbsp;&nbsp;•&nbsp;&nbsp;
-  <a href="https://dirgatech.id">🌐 Website DirgaTech</a>
-</h3>
+<p>
+  <a href="https://github.com/Dirga-Tech/gootify-releases/releases/download/v3.5.2/Gootify-3.5.2.apk">
+    <strong>⬇️ Download Gootify v3.5.2 APK</strong>
+  </a>
+  &nbsp;•&nbsp;
+  <a href="#apa-yang-baru-di-v352">✨ Yang Baru di v3.5.2</a>
+  &nbsp;•&nbsp;
+  <a href="#tampilan-aplikasi">📱 Tampilan</a>
+  &nbsp;•&nbsp;
+  <a href="#spesifikasi-teknis--verifikasi">🔐 Spesifikasi &amp; Verifikasi</a>
+</p>
 
 </div>
 
 ---
 
-## ✨ Tentang Gootify
+## Ringkasan Eksekutif
 
-**Gootify** (`com.dirgatech.gootify`) adalah pemutar musik Android generasi baru yang dikembangkan oleh **[DirgaTech](https://dirgatech.id)**. Dirancang dengan perpaduan estetika **Material You**, **Liquid Glass (`GlassSurface`)**, **LockScreen Player + Karaoke**, **CanvasArt**, dan **Dynamic Island 3D**, Gootify menghadirkan pengalaman streaming musik online & offline yang mulus, lirik **Apple Music** & **Enhanced Lyrics** multi-sumber, **Listen Together Dual-Mode (Online + LAN Wi-Fi Lokal)**, hingga studio kreatif lengkap (**Pemisah Vokal & Instrumen**, **Poster Musik 3D / Foto Live / Video MP4**, dan **Generator Video Lirik Portrait 9:16 & Landscape 16:9**) langsung dari ponsel Anda.
+**Gootify v3.5.2** (dikembangkan oleh **DirgaTech**) menghadirkan pengalaman hiburan all-in-one generasi terbaru di Android: pemutaran musik berkualitas tinggi tanpa iklan, pemisahan vokal AI (**Vocal Remover 2-Track**), pembuat **Video Lirik Portrait 9:16** &amp; **Poster Studio Live Motion**, **Mode Baca Komik/Webtoon 8 Server**, fitur **Belajar Chord Gitar &amp; Piano berbasis DSP**, **14 Tema Bergaya WCAG 2.1**, **15 Ikon Aplikasi HD bertema Gootify**, serta **Font Store Global**.
 
-Repositori ini merupakan pusat distribusi resmi rilis APK **Gootify**, metadata **Auto-Updater** (`version.json`), dan aset lencana animasi level pendengar (`gif_transparan/`).
+Seluruh pembaruan terbaru diterapkan secara aditif tanpa menghapus satu pun fitur eksklusif Gootify yang sudah ada (Vocal Remover Dual-Stem, Portrait 9:16 5 Template, Listen Together Dual-Mode Server + LAN Wi-Fi, Login Spotify Dual-Provider, dan Voice Wake Word `"Hei Gootify"`).
 
 ---
 
-## 📱 Galeri Tampilan
+## Apa yang Baru di v3.5.2
+
+### Fitur &amp; Engine Baru
+- **Mode Baca Komik &amp; Webtoon Multi-Server (`Servers 1–8` + Offline Reader)**
+  Jelajahi katalog komik, manga, manhwa, dan manhua lintas 8 server aktif (termasuk dukungan unduhan chapter offline, riwayat baca, pengaturan pembaca penuh, serta proteksi Referer otomatis).
+- **Belajar Chord Gitar &amp; Piano (Audio DSP Engine)**
+  Analisis progresi chord langsung dari audio lagu, diselaraskan dengan baris lirik, serta menampilkan diagram jari Gitar dan tuts Piano secara interaktif.
+- **14 Tema Bergaya WCAG 2.1 + Mesin Partikel Latar**
+  Tema premium berkalibrasi kontras otomatis (AA/Large Icon 3:1 &amp; Normal Text 4.5:1) lengkap dengan lapisan partikel dinamis di latar pemutar dan antarmuka.
+- **15 Ikon Aplikasi HD Gootify + Auto-Recovery Launcher**
+  Pilih 15 variasi ikon logo **G** khas DirgaTech (`MainActivityAliasStyle01–15`) langsung dari pengaturan Tema, dilengkapi pemulihan ikon otomatis setelah update aplikasi.
+- **Font Store Global (`FontRepository` &amp; `FontDownloadWorker`)**
+  Unduh font TTF/OTF secara latar belakang untuk mengganti tipografi aplikasi, poster lagu, hingga ekspor Video Lirik.
+- **Misi Harian EXP Level 1–10 &amp; Api Streak 3-Lidah Baru**
+  Dapatkan bonus EXP melalui Misi Harian otomatis dan ikon animasi Api Streak 3-lidah bergradasi baru.
+- **Pengalih Bahasa Aplikasi (Indonesia / Inggris)**
+  Ganti bahasa aplikasi kapan saja lewat dialog pengaturan bahasa tanpa bergantung pada setelan sistem perangkat.
+- **Poster Studio Mode 2 HD/FHD &amp; Live Video Motion Photo**
+  Render poster lagu resolusi tinggi maupun ekspor Motion Photo / Video pendek FHD dengan watermark logo adaptif.
+- **Pembaruan Video Lirik Tanpa Batas 180 Detik + Lompat ke Reff**
+  Durasi video lirik kini mengikuti penuh panjang lagu (`probeAudioDurationSec`) ditambah pemilih baris lirik agar Anda bisa langsung melompat ke bagian Reff/Chorus.
+
+### Optimasi &amp; Stabilitas
+- Akselerasi startup aplikasi, penyederhanaan transisi navigasi, serta efisiensi baterai saat idle menggunakan `collectLatest` di loop latar `MusicService`.
+- Penjaga keamanan bitmap salinan (`Coil` memory cache protection) pada Video Lirik, Widget layar utama, dan Share Card.
+- Perbaikan parsing parser anime/komik untuk tag bersarang serta fallback varian TTF terdekat pada Fontsource.
+
+---
+
+## Fitur Unggulan Lengkap Gootify
+
+| Kategori | Kemampuan Utama |
+| --- | --- |
+| **Pemutar &amp; Audio AI** | Streaming &amp; unduhan offline HQ, **AI Vocal Remover 2-Track** (`DualStemAudioEngine`), equalizer &amp; pengatur balans **Vokal / Instrumen** real-time, normalisasi audio, pengubah pitch/tempo. |
+| **Lirik &amp; Kreasi Konten** | Lirik sinkron multi-provider (LRCLIB, KuGou, Musixmatch, BetterLyrics, SimpMusic, PaxSenix), **Video Lirik Portrait 9:16 (5 template) &amp; Landscape 16:9**, bebas batas 180 detik, **Poster Studio HD/FHD &amp; Live Motion**. |
+| **Komunitas &amp; Interaksi** | **Listen Together Dual-Mode** (Online **Gootify Server** + **LAN Wi-Fi P2P** lokal), **Voice Command (`"Hei Gootify"`)** dengan TTS lokal, **Dynamic Island** overlay sistem, Widget Home Screen. |
+| **Integrasi Akun** | Login **Spotify Dual-Provider**, import playlist Spotify ke antrean/koleksi lokal, sinkronisasi Last.fm, Discord Rich Presence, backup/restore penuh data &amp; perjalanan musik. |
+| **Eksplorasi &amp; Gamifikasi** | **Mode Baca Komik 8 Server**, **Belajar Chord Gitar &amp; Piano**, pengenal lagu ala Shazam (`libvibra_fp.so`), **Music Journey Level 1–10 + Misi Harian + Streak**, kartu rangkuman tahunan **Wrapped**. |
+| **Personalisasi Ekstrem** | **14 Tema Bergaya + Mesin Partikel**, **15 Ikon Aplikasi HD**, **Font Store Global**, Lock Screen Player kustom, serta pemilihan bahasa **Indonesia / Inggris**. |
+
+---
+
+## Tampilan Aplikasi
 
 <table>
   <tr>
     <td align="center" width="25%">
-      <img src="assets/screenshots/01-beranda.jpg" alt="Beranda & Quick Picks" width="100%" /><br />
-      <b>Beranda &amp; Quick Picks</b>
+      <img src="assets/screenshots/01-beranda.jpg" alt="Beranda Gootify" width="100%" /><br />
+      <sub><strong>Beranda &amp; Rekomendasi</strong></sub>
     </td>
     <td align="center" width="25%">
-      <img src="assets/screenshots/02-pemutar-musik.jpg" alt="Pemutar & Efek Audio" width="100%" /><br />
-      <b>Pemutar &amp; Efek Audio</b>
+      <img src="assets/screenshots/02-pemutar-musik.jpg" alt="Pemutar Musik &amp; Vocal Remover" width="100%" /><br />
+      <sub><strong>Pemutar &amp; Mixer Audio</strong></sub>
     </td>
     <td align="center" width="25%">
-      <img src="assets/screenshots/03-lirik-sinkron.jpg" alt="Lirik Sinkron & Terjemahan" width="100%" /><br />
-      <b>Lirik Sinkron</b>
+      <img src="assets/screenshots/03-lirik-sinkron.jpg" alt="Lirik Sinkron" width="100%" /><br />
+      <sub><strong>Lirik Sinkron Real-Time</strong></sub>
     </td>
     <td align="center" width="25%">
-      <img src="assets/screenshots/04-dynamic-island.jpg" alt="Dynamic Island 3D" width="100%" /><br />
-      <b>Dynamic Island 3D</b>
+      <img src="assets/screenshots/04-dynamic-island.jpg" alt="Dynamic Island" width="100%" /><br />
+      <sub><strong>Dynamic Island Overlay</strong></sub>
     </td>
   </tr>
   <tr>
     <td align="center" width="25%">
-      <img src="assets/screenshots/05-streak-api.jpg" alt="Streak Evolusi Api" width="100%" /><br />
-      <b>Streak Evolusi Api</b>
+      <img src="assets/screenshots/05-streak-api.jpg" alt="Streak &amp; Level" width="100%" /><br />
+      <sub><strong>Streak &amp; Misi Level</strong></sub>
     </td>
     <td align="center" width="25%">
-      <img src="assets/screenshots/06-profil-statistik.jpg" alt="Profil & Level XP" width="100%" /><br />
-      <b>Profil &amp; Level XP</b>
+      <img src="assets/screenshots/06-profil-statistik.jpg" alt="Profil &amp; Statistik" width="100%" /><br />
+      <sub><strong>Profil &amp; Music Journey</strong></sub>
     </td>
     <td align="center" width="25%">
-      <img src="assets/screenshots/07-perpustakaan-import.jpg" alt="Perpustakaan & Import Playlist" width="100%" /><br />
-      <b>Perpustakaan &amp; Import</b>
+      <img src="assets/screenshots/07-perpustakaan-import.jpg" alt="Perpustakaan &amp; Import" width="100%" /><br />
+      <sub><strong>Perpustakaan &amp; Import</strong></sub>
     </td>
     <td align="center" width="25%">
-      <img src="assets/screenshots/08-pengaturan-integrasi.jpg" alt="Pengaturan & Integrasi" width="100%" /><br />
-      <b>Pengaturan &amp; Integrasi</b>
+      <img src="assets/screenshots/08-pengaturan-integrasi.jpg" alt="Pengaturan &amp; Integrasi" width="100%" /><br />
+      <sub><strong>Pengaturan &amp; Tema</strong></sub>
     </td>
   </tr>
 </table>
 
 ---
 
-## 🚀 Fitur Unggulan Lengkap
+## Spesifikasi Teknis &amp; Verifikasi
 
-### 🎧 Pemutaran & Kualitas Audio
-- **Streaming Musik Online Bebas Gangguan:** Putar jutaan lagu, album, radio, dan video musik dengan dukungan pemutaran latar belakang penuh serta mode **Audio / Video**.
-- **Preset Efek Audio Instan:** Ubah nuansa lagu langsung dari layar pemutar dengan preset **Normal**, **Sped up**, **Slowed + reverb**, hingga **Super Slowed**, plus kontrol **Pitch** & **Tempo** manual.
-- **Equalizer, Normalisasi & Skip Silence:** Sesuaikan karakter suara dengan Equalizer bawaan, Audio Normalization, Audio Offload, dan lewati bagian hening secara otomatis.
-- **Offline Cache & Simpan ke Perangkat:** Simpan lagu untuk didengarkan secara offline di dalam aplikasi, atau ekspor audio ke penyimpanan perangkat (`Music/Gootify/`) lengkap dengan efek suara & pengaturan EQ yang aktif.
-
-### 🎤 Lirik, Terjemahan & Studio Kreatif
-- **Tampilan Lirik Apple Music, Enhanced Lyrics & Multi-Provider:** Mendukung lirik real-time per baris/kata dari berbagai penyedia lirik (*SimpMusic, LrcLib, BetterLyrics, KuGou, Musixmatch, Paxsenix*) dengan pengatur geser sinkronisasi (`Sync - / +`), peningkatan kontras & keterbacaan `LyricsLine`, dan tampilan **Lirik Penuh**.
-- **Terjemahan Lirik:** Terjemahkan lirik lagu berbahasa asing langsung di layar pemutar.
-- **Pemisah Vokal & Instrumen (Vocal Remover):** Pisahkan jalur **Vokal** dan **Instrumen (Karaoke)** dari lagu yang sedang diputar dan simpan hasilnya langsung ke folder `Music/Gootify/`.
-- **Poster Studio Mode 1 & Mode 2 (Foto, Foto Live, & Video MP4):**
-  - **Mode 1 (Kolase 3 Lagu)** & **Mode 2 (Poster Foto 3D Semua Resolusi)** dengan pilihan tema kartu **Akrilik Klasik** dan **Glassmorphism Card** berlogo Gootify.
-  - Mendukung ekspor **Foto PNG**, **Foto Live (`MVIMG_Gootify_*.jpg` Motion Photo)** ke `Pictures/Gootify/`, serta **Video Poster MP4 (720p/1080p + Audio & Efek Lagu)** ke `Movies/Gootify/` lengkap dengan animasi 3D **Wave + Flipped**, **Flipped**, dan **Wave**.
-  - **Cutout AI Multi-Tier Presisi Tinggi:** Otomatis memisahkan subjek & latar belakang secara fleksibel melalui `remove.bg` API *(opsional)*, **BRIA RMBG-1.4 AI**, **iLoveIMG AI**, **BiRefNet AI**, hingga fallback offline **MLKit**.
-- **Generator Video Lirik (Portrait 9:16 & Landscape 16:9):**
-  - Mendukung format **Portrait 9:16** *(TikTok / Reels / Shorts)* sekaligus **Landscape 16:9**, dengan 5 model Portrait (*Kaset Klasik, Cinematic, Kartu Player, Vinyl Panggung, Minimalis*) ditambah template baru **LyricsCode** & **Cyber Orbit HUD** yang responsif di **Portrait maupun Landscape**.
-  - Dilengkapi 8 mode gerak **3D Smooth Float**, 4 latar belakang, 4 gaya font, pengaturan skala/posisi lirik, panduan *Safe Area*, sinkronisasi efek audio & EQ, serta disimpan ke `Movies/Gootify/`.
-
-### 🫧 Antarmuka Modern, LockScreen & Dynamic Island 3D
-- **Material You, Liquid Glass & `GlassSurface`:** Tampilan gelap elegan dengan navigasi efek kaca *frosted*, warna adaptif dinamis, serta mode **Pure Black (AMOLED)**.
-- **Pemutar LockScreen & Karaoke:** Kontrol pemutar langsung dari layar kunci lengkap dengan lirik karaoke sinkron dan panduan izin overlay yang mudah.
-- **CanvasArt Video Latar:** Latar belakang video animasi pendek (**CanvasArt**) langsung di layar pemutar musik.
-- **Dynamic Island 3D Melayang:** Kapsul musik interaktif yang tetap tampil saat membuka layar utama atau aplikasi lain — tersedia dalam mode **Bola**, **Kecil**, dan **Sedang** dengan tema **Normal** atau **Liquid Glass**.
-- **5 Pilihan Widget Layar Utama:** *Music Player*, *Compact Square*, *Compact Wide*, *Liquid Glass (4×2)*, dan *Liquid Glass Pill (4×1)*.
-
-### 🔥 Perjalanan Musik & Gamifikasi
-- **Streak Harian & Evolusi Warna Api:** Bangun kebiasaan mendengarkan setiap hari untuk membuka evolusi warna api:
-  - `1–10 Hari`: **Api Kuning Biasa** (*Percikan*)
-  - `11–30 Hari`: **Api Oren** (*Kobaran Oren*)
-  - `31–70 Hari`: **Api Oren Tua Tebal** (*Bara Membara*)
-  - `71–100+ Hari`: **Api Ungu** (*Api Ungu Mistis*)
-- **Sistem Listener Level XP:** Kumpulkan XP mendengarkan untuk naik level lengkap dengan lencana animasi transparan.
-- **Ringkasan Bulanan (Wrapped):** Ringkasan statistik lagu teratas, artis terfavorit, durasi mendengarkan, dan pembuatan playlist otomatis dengan artwork resmi **Gootify**.
-- **Profil & Statistik Lengkap:** Lacak total waktu dengar, total lagu, rekor harian/bulanan, serta kartu profil yang dapat dibagikan.
-
-### 🎙️ Kontrol Pintar, Listen Together Dual-Mode & Integrasi
-- **Listen Together Dual-Mode (Online + LAN):** Dengarkan musik bersama teman secara real-time lewat **Gootify Server (Online)** maupun mode **Gootify LAN (Wi-Fi Lokal)** tanpa server eksternal menggunakan WebSocket Ktor & penemuan ruangan otomatis (*NSD*).
-- **Spotify Dual-Provider & Session Backup:** Integrasi Spotify Dual-Provider beserta pencadangan sesi akun otomatis.
-- **Perintah Suara & Wake Word `"Hei Gootify"`:** Kendalikan pemutar lagu secara hands-free dengan deteksi kata aktivasi offline.
-- **Pengenalan Lagu Otomatis:** Identifikasi judul & artis dari lagu yang sedang terdengar di sekitar Anda melalui sidik jari audio dan lihat riwayat pencariannya.
-- **Import Playlist Instan:** Impor daftar putar dari tautan layanan musik populer maupun file **CSV** langsung ke pustaka Anda.
-- **Integrasi Ekosistem:** Dukungan **Discord Rich Presence**, scrobbling **Last.fm**, **Alarm Musik**, deep link `gootify://`, serta **Android TV**.
-- **Backup, Restore & Auto-Update:** Cadangkan seluruh database, playlist, pengaturan, sesi, dan statistik perjalanan musik (`.backup` / `.json`), serta terima notifikasi pembaruan otomatis resmi dari repositori ini.
+| Parameter | Nilai Terverifikasi (`v3.5.2`) |
+| --- | --- |
+| **Application ID** | `com.dirgatech.gootify` |
+| **Versi Aplikasi** | `3.5.2` (`versionCode: 352`) |
+| **Minimum / Target SDK** | Android 7.0 (API 24) — Android 16 (API 36) |
+| **ABI / Arsitektur Native** | Universal (`arm64-v8a`, `armeabi-v7a`) |
+| **Ukuran APK** | `43.128.307` byte (~41,13 MiB) |
+| **SHA-256 APK (`Gootify-3.5.2.apk`)** | `8581aa5da5545b732209736e9ada4724671c2b9d1ee29a0b115189be4468090b` |
+| **SHA-256 Sertifikat Rilis (v2)** | `8ffb0ea999f87bcd122703ad7f77840adb948a705e8df657b6919c29da402f87` |
+| **Pemilik Sertifikat (`DN`)** | `CN=Gootify, OU=Dev, O=DirgaTech, L=Indonesia, ST=Indonesia, C=ID` |
+| **OTA Update Endpoint** | [`version.json`](https://raw.githubusercontent.com/Dirga-Tech/gootify-releases/main/version.json) |
 
 ---
 
-## 📥 Cara Instalasi & Pembaruan
-
-1. Unduh file **`Gootify-3.5.1.apk`** dari halaman **[Rilis Terbaru](https://github.com/Dirga-Tech/gootify-releases/releases/latest)**.
-2. Buka file APK pada perangkat Android Anda. Jika diminta, aktifkan izin **Instal aplikasi tidak dikenal** (*Install unknown apps*) untuk browser atau pengelola file Anda.
-3. Ketuk **Instal** lalu buka **Gootify**.
-4. Ke depannya, Anda tidak perlu mengecek manual — Gootify dilengkapi fitur **Auto-Update** yang akan memberi tahu saat versi terbaru tersedia.
-
-> **Catatan Pembaruan:**
-> - Pengguna **v3.2.5** ke atas dapat langsung memasang APK **v3.5.1** di atas aplikasi yang sudah terinstal (seluruh data, playlist, dan statistik tetap aman).
-> - Jika Anda masih menggunakan versi lawas **v1.0.0**, lakukan **Backup** di *Pengaturan → Cadangkan & Pulihkan*, hapus versi lama, instal **v3.5.1**, lalu **Restore** data Anda.
-
----
-
-## 🛠️ Spesifikasi Teknis & Verifikasi APK
-
-| Properti | Detail |
-| :--- | :--- |
-| **Nama Aplikasi** | Gootify |
-| **Package ID** | `com.dirgatech.gootify` |
-| **Versi Rilis Saat Ini** | `v3.5.1` (`versionCode: 351`) |
-| **Minimum Android** | Android 7.0 Nougat (API 24) |
-| **Target SDK** | Android 16 (API 36) |
-| **Arsitektur** | Universal (`arm64-v8a` & `armeabi-v7a`) |
-| **Ukuran APK** | `~40.2 MB` (`42.115.602` bytes) |
-| **SHA-256 APK (`v3.5.1`)** | `4142c69e86432499abf15ec95ba41e58e68f42fc6ab0f676fbbc39be3c4215c7` |
-| **Signer Certificate** | `CN=Gootify, OU=Dev, O=DirgaTech, L=Indonesia, ST=Indonesia, C=ID` |
-| **SHA-256 Certificate** | `8ffb0ea999f87bcd122703ad7f77840adb948a705e8df657b6919c29da402f87` |
-
----
-
-## 📋 Catatan Rilis & Tanya Jawab
+## Riwayat Rilis
 
 <details open>
-<summary><b>Catatan Rilis Resmi — v3.5.1 (Klik untuk membuka/menutup)</b></summary>
+<summary><strong>v3.5.2 — Update Besar Fitur &amp; Optimasi (Terbaru)</strong></summary>
 
-- **Hotfix Crash Bitmap:** Memperbaiki crash `Canvas: trying to use a recycled bitmap` pada Coil `AsyncImagePainter` setelah ekspor Video Lirik dengan menggunakan salinan bitmap terpisah di `LyricVideoShareUtils.loadCoverBitmap` serta menghapus pemanggilan `.recycle()` agresif pada bitmap cache/drawable di `LyricVideoShareUtils` dan `LyricVideoRenderer`.
-- Tetap mencakup seluruh fitur baru **v3.5.0** (LockScreen Player, CanvasArt, Spotify Dual-Provider & Session Backup, Apple Music & Enhanced Lyrics, Video Lirik Portrait & Landscape `LyricsCode` + `Cyber Orbit HUD`, Listen Together Dual-Mode, Poster Studio Mode 2 Live/Video + Glassmorphism, dan Pemisah Vokal).
-
-</details>
-
-<details>
-<summary><b>Catatan Rilis Resmi — v3.5.0 (Klik untuk membuka/menutup)</b></summary>
-
-- **Pemutar LockScreen & CanvasArt:** Pemutar layar kunci penuh dengan lirik karaoke & dialog izin overlay, serta latar video **CanvasArt** di layar pemutar.
-- **Lirik & UI Glass:** Pembaruan tampilan lirik **Apple Music** & **Enhanced Lyrics**, keterbacaan/kontras **LyricsLine**, serta navigasi efek kaca **GlassSurface**.
-- **Spotify Dual-Provider & Session Backup:** Dukungan dual-provider Spotify dan cadangan sesi akun otomatis.
-- **Video Lirik Portrait 9:16 & Landscape 16:9:** Template baru **LyricsCode** dan **Cyber Orbit HUD** kini hadir untuk mode **Portrait 9:16** maupun **Landscape 16:9**, 8 mode **3D Smooth Float**, plus seluruh 5 model Portrait bawaan Gootify tetap dipertahankan.
-- **Listen Together Dual-Mode:** Mode Online **Gootify Server** tetap dipertahankan berdampingan dengan **Gootify LAN (Wi-Fi Lokal)** lewat Ktor WebSocket & NSD discovery.
-- **Poster Studio Mode 2 Upgrades:** Tema **Glassmorphism Card**, ekspor **Foto Live (Motion Photo)** & **Video Poster MP4 (720p/1080p + audio lagu + efek audio)**, animasi 3D **Wave / Flipped**, dan cutout AI multi-tier (`remove.bg` API key opsional, `BRIA RMBG-1.4`, `iLoveIMG`, `BiRefNet`, `MLKit`).
-- **Fitur Bawaan Tetap Utuh:** Pemisah Vokal & Instrumen (`RemoveMusicVocalRemover`) tetap dipertahankan dengan perbaikan proteksi.
+- Menambahkan **Mode Baca Komik/Webtoon Multi-Server (8 server + offline)**.
+- Menambahkan **Belajar Chord Gitar &amp; Piano DSP** lengkap dengan penyelarasan lirik.
+- Menambahkan **14 Tema Bergaya (WCAG 2.1 + partikel latar)** &amp; **15 Ikon HD Gootify**.
+- Menambahkan **Font Store Global** + worker latar belakang &amp; **Pengalih Bahasa ID/EN**.
+- Menambahkan **Misi Harian EXP Level 1–10** dan desain baru ikon **Api Streak 3-Lidah**.
+- Menghapus batas durasi 180 detik pada Video Lirik &amp; menambahkan **Pemilih Baris Reff**.
+- Pembaruan **Poster Studio Mode 2 HD/FHD** serta optimasi baterai &amp; Coil bitmap safety.
 
 </details>
 
 <details>
-<summary><b>Catatan Rilis Resmi — v3.2.7</b></summary>
+<summary><strong>v3.5.1 — Hotfix Recycled Bitmap &amp; Stabilitas Video Lirik</strong></summary>
 
-- Menambahkan mode **Portrait 9:16** untuk Video Lirik (TikTok / Reels / Shorts) sambil mempertahankan mode **Landscape 16:9**.
-- 5 model tampilan Portrait: **Kaset Klasik**, **Cinematic**, **Kartu Player**, **Vinyl Panggung**, dan **Minimalis**.
-- Pilihan latar belakang (Hitam, Blur Sampul, Gradasi, Aurora), 4 gaya font, pengatur ukuran & posisi vertikal lirik, panduan *Safe Area*, serta pratinjau layar penuh.
+- Memastikan salinan bitmap independen di `LyricVideoShareUtils.loadCoverBitmap` agar cache gambar Coil tidak ter-recycle saat ekspor Video Lirik.
 
 </details>
 
 <details>
-<summary><b>Catatan Rilis Resmi — v3.2.6 (Klik untuk membuka)</b></summary>
+<summary><strong>v3.5.0 — Ekosistem Fitur Lanjutan Gootify</strong></summary>
 
-- Cover **Ringkasan (Wrapped)** baru berlogo resmi **Gootify**, bulan & tahun dinamis mengikuti bulan sebelumnya, dan penyimpanan cover permanen di penyimpanan internal aplikasi.
-- Perbaikan deteksi kata aktivasi suara **`"Hei Gootify"`** pada Wake Word Detector & Parser.
-- Pembaruan halaman **Tentang** resmi ke **DirgaTech**.
-- Pembaruan tautan bagikan lagu, dukungan deep link **`gootify://play`** & **`gootify://home`**, serta pembersihan prefix upload & User-Agent.
-- Isolasi penuh action broadcast, widget, notifikasi, dan alarm di bawah **`com.dirgatech.gootify.*`**.
-- Pemutar musik lengkap dengan lirik multi-provider & terjemahan, Pemisah Vokal & Instrumen, Poster Musik, Video Lirik, Simpan ke Perangkat + EQ, Listener Level XP, Streak Percikan Api, Dynamic Island 3D, & Auto-Update resmi DirgaTech.
-
-</details>
-
-<details>
-<summary><b>FAQ Singkat</b></summary>
-
-- **Apakah Gootify membutuhkan layanan Google (GMS)?**
-  Tidak. Build rilis ini merupakan varian **FOSS Universal** yang dapat berjalan lancar di perangkat Android standar maupun tanpa layanan Google.
-- **Di mana file lagu, poster, atau video lirik yang disimpan ke perangkat berada?**
-  - Audio & hasil Vocal Remover disimpan ke **`Music/Gootify/`**.
-  - Poster PNG & **Foto Live** (`MVIMG_Gootify_*.jpg`) disimpan ke **`Pictures/Gootify/`**.
-  - **Video Lirik** & **Video Poster** (`.mp4`) disimpan ke **`Movies/Gootify/`**.
-- **Bagaimana cara mengecek pembaruan di dalam aplikasi?**
-  Masuk ke **Pengaturan → Pembaruan** untuk memeriksa pembaruan secara manual, atau biarkan pemeriksaan otomatis berjalan saat aplikasi dibuka.
+- Video Lirik Portrait 9:16 (5 template), Listen Together Dual-Mode, Vocal Remover 2-Track, Login Spotify Dual-Provider, Dynamic Island, dan Voice Wake Word `"Hei Gootify"`.
 
 </details>
 
 ---
 
-## 📂 Struktur Repositori
+## Struktur Repositori
 
 ```text
-gootify-releases/
+Dirga-Tech/gootify-releases/
 ├── assets/
-│   ├── banner.png           # Banner resmi Gootify
-│   └── screenshots/         # 8 screenshot antarmuka Gootify
-├── gif_transparan/          # Aset animasi transparan lencana Listener Level
-├── version.json             # Endpoint metadata Auto-Updater aplikasi Gootify
-└── README.md                # Dokumentasi utama repositori
+│   ├── banner.png            # Banner resmi Gootify v3.5.2 DirgaTech
+│   └── screenshots/          # 8 tangkapan layar fitur antarmuka
+├── gif_transparan/           # Aset animasi transparan Level 1-10 (loop & up)
+├── README.md                 # Dokumentasi & etalase rilis resmi
+└── version.json              # Manifest pembaruan OTA dalam aplikasi
 ```
 
 ---
 
 <div align="center">
-
-Dikembangkan dengan penuh dedikasi oleh **[DirgaTech](https://dirgatech.id)**  
-[⬇️ Unduh Gootify v3.5.1](https://github.com/Dirga-Tech/gootify-releases/releases/latest) • [🌐 dirgatech.id](https://dirgatech.id)
-
+  <sub>Dikembangkan dan dikelola oleh <strong>DirgaTech</strong> • Distribusi Rilis Resmi <a href="https://github.com/Dirga-Tech/gootify-releases">Dirga-Tech/gootify-releases</a></sub>
 </div>
