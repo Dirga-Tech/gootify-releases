@@ -1,20 +1,20 @@
 <div align="center">
 
-<img src="assets/banner.png" alt="Gootify Banner v3.5.3 by DIRGA TECH" width="100%" />
+<img src="assets/banner.png" alt="Gootify Banner v3.5.4 by DIRGA TECH" width="100%" />
 
 <br />
 <br />
 
 # Gootify
 
-**Streaming Musik Hi-Res, AI Vocal Remover, Mode Baca Komik &amp; Belajar Chord dalam Satu Aplikasi**
+**Streaming Musik Hi-Res, AI Vocal Remover, Video Lirik IDE Studio 3D &amp; Mode Baca Komik dalam Satu Aplikasi**
 
 <p>
   <a href="https://github.com/Dirga-Tech/gootify-releases/releases/latest">
-    <img src="https://img.shields.io/badge/Versi-v3.5.3-00C9A7?style=for-the-badge&logo=android&logoColor=white" alt="Versi v3.5.3" />
+    <img src="https://img.shields.io/badge/Versi-v3.5.4-00C9A7?style=for-the-badge&logo=android&logoColor=white" alt="Versi v3.5.4" />
   </a>
-  <a href="https://github.com/Dirga-Tech/gootify-releases/releases/download/v3.5.3/Gootify-3.5.3.apk">
-    <img src="https://img.shields.io/badge/Download-APK%20(41.1%20MB)-0091EA?style=for-the-badge&logo=google-play&logoColor=white" alt="Download APK v3.5.3" />
+  <a href="https://github.com/Dirga-Tech/gootify-releases/releases/download/v3.5.4/Gootify-3.5.4.apk">
+    <img src="https://img.shields.io/badge/Download-APK%20(41.2%20MB)-0091EA?style=for-the-badge&logo=google-play&logoColor=white" alt="Download APK v3.5.4" />
   </a>
   <img src="https://img.shields.io/badge/Android-7.0%2B%20(API%2024--36)-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Android 7.0+" />
   <img src="https://img.shields.io/badge/Arsitektur-Universal%20ARM64%20%2F%20ARMv7-3D5AFE?style=for-the-badge" alt="Universal ARM64 ARMv7" />
@@ -24,11 +24,11 @@
 </p>
 
 <p>
-  <a href="https://github.com/Dirga-Tech/gootify-releases/releases/download/v3.5.3/Gootify-3.5.3.apk">
-    <strong>⬇️ Download Gootify v3.5.3 APK</strong>
+  <a href="https://github.com/Dirga-Tech/gootify-releases/releases/download/v3.5.4/Gootify-3.5.4.apk">
+    <strong>⬇️ Download Gootify v3.5.4 APK</strong>
   </a>
   &nbsp;•&nbsp;
-  <a href="#apa-yang-baru-di-v353--v352">✨ Yang Baru</a>
+  <a href="#apa-yang-baru-di-v354">✨ Yang Baru</a>
   &nbsp;•&nbsp;
   <a href="#tampilan-aplikasi">📱 Tampilan</a>
   &nbsp;•&nbsp;
@@ -41,42 +41,30 @@
 
 ## Ringkasan Eksekutif
 
-**Gootify v3.5.3** (dikembangkan oleh **DIRGA TECH**) menghadirkan pengalaman hiburan all-in-one generasi terbaru di Android: pemutaran musik berkualitas tinggi tanpa iklan, pemisahan vokal AI (**Vocal Remover 2-Track**), pembuat **Video Lirik Portrait 9:16** &amp; **Poster Studio Live Motion**, **Mode Baca Komik/Webtoon 8 Server**, fitur **Belajar Chord Gitar &amp; Piano berbasis DSP**, **14 Tema Bergaya WCAG 2.1**, **15 Ikon Aplikasi HD bertema Gootify**, serta **Font Store Global**.
+**Gootify v3.5.4** (dikembangkan oleh **DIRGA TECH**) menambahkan gaya pembuatan Video Lirik koding sinematik generasi baru: **IDE Studio 3D** — melengkapi **LyricsCode Style** dan **Cyber Orbit HUD** yang sudah ada. Rasakan pengalaman streaming musik berkualitas tinggi tanpa iklan, pemisahan vokal AI (**Vocal Remover 2-Track**), pembuat **Video Lirik Portrait 9:16 &amp; Landscape 16:9**, **Poster Studio Live Motion**, **Mode Baca Komik/Webtoon 8 Server**, **Belajar Chord Gitar &amp; Piano berbasis DSP**, **14 Tema Bergaya WCAG 2.1**, **15 Ikon Aplikasi HD bertema Gootify**, serta **Font Store Global**.
 
-Seluruh pembaruan terbaru diterapkan secara aditif tanpa menghapus satu pun fitur eksklusif Gootify yang sudah ada (Vocal Remover Dual-Stem, Portrait 9:16 5 Template, Listen Together Dual-Mode Server + LAN Wi-Fi, Login Spotify Dual-Provider, dan Voice Wake Word `"Hei Gootify"`). Halaman **Tentang Developer** kini juga dirancang ulang sepenuhnya untuk Gootify (**Powered by DIRGA TECH**) dan bebas crash.
+Seluruh pembaruan terbaru diterapkan secara aditif tanpa menghapus satu pun fitur eksklusif Gootify yang sudah ada (Vocal Remover Dual-Stem, Portrait 9:16 5 Template, LyricsCode Style, Listen Together Dual-Mode Server + LAN Wi-Fi, Login Spotify Dual-Provider, dan Voice Wake Word `"Hei Gootify"`).
 
 ---
 
-## Apa yang Baru di v3.5.3 &amp; v3.5.2
+## Apa yang Baru di v3.5.4
 
-### Pembaruan Terbaru (`v3.5.3`)
-- **Perbaikan Crash Menu Tentang Developer:** Menghilangkan pemanggilan ikon adaptif di Compose (`R.mipmap.ic_launcher`) yang sebelumnya menyebabkan crash saat membuka menu Tentang Developer di Android 8+, sekaligus melindunginya dengan handler tautan aman.
-- **Rombak Desain Halaman Tentang Gootify (`Powered by DIRGA TECH`):** Tampilan modern Material 3 dengan identitas resmi Gootify, **Website:** `dirgatech.id`, **Email:** `developer@dirgatech.id`, dan **WhatsApp:** `+62 813-4851-3017` lengkap dengan tombol salin cepat.
+### Gaya Video Lirik Koding Baru: `IDE Studio 3D`
+- **Tampilan IDE TypeScript 3D Sinematik (`IdeStudioStyleRenderer`):** Monitor IDE gelap bernuansa ruang studio dirender secara vektor tajam dengan perspektif 3D (`android.graphics.Camera` + `Matrix`) sehingga teks tetap super tajam saat kamera melakukan *close-up zoom*.
+- **Antarmuka IDE Lengkap &amp; Hidup:** Dilengkapi **Title Bar**, **Activity Bar**, **Explorer Tree** (dengan file lagu `<judul>.ts` aktif), **Editor Tabs &amp; Breadcrumbs**, **Line-Number Gutter &amp; Indent Guide**, **Terminal Next.js live** (`○ Compiling /studio/<slug> ...` → `✓ Compiled in <ms>`), serta **Status Bar** dengan indikator **`Ln X, Col Y`** dinamis.
+- **Formatter Lirik → TypeScript Cerdas (`IdeStudioCodeFormatter`):** Mengubah setiap baris lirik menjadi kode TypeScript idiomatis dengan palet sintaks VS Code Dark+ (`"use client"`, import header, bait 2 baris, penutup `}`), tanpa memotong kata (baris panjang otomatis terbungkus rapi ke 2 baris berindentasi).
+- **Efek Khas Video Koding Viral:**
+  - **Kursor vertikal putih bercahaya** dengan pelacakan ketik sub-piksel monotonik (mendukung *word-sync* maupun *line-sync*).
+  - **Kotak seleksi biru (`#1E4976` / `#388BFD`)** pada argumen kata penting.
+  - **Popup IntelliSense Autocomplete** (`value`, `ref`, `type`) muncul organik saat pengetikan berlangsung.
+  - **Koreografi Kamera Dinamis:** *Zoom-out establishing shot* saat intro/jeda bait/outro dan *zoom-in close-up tracking* yang mulus mengikuti kursor.
+- **Kompatibel Penuh dengan Fitur Gootify:** Berjalan sempurna pada **Landscape 16:9 (`1280×720`)** maupun **Portrait 9:16 (`720×1280`)**, mendukung slider **Skala &amp; Offset Vertikal Lirik**, **Efek Salju**, **Getar Bass (Jedag-Jedug)**, **Area Aman TikTok/Shorts**, dan **Pratinjau Layar Penuh**.
 
-### Fitur &amp; Engine Baru
-- **Mode Baca Komik &amp; Webtoon Multi-Server (`Servers 1–8` + Offline Reader)**
-  Jelajahi katalog komik, manga, manhwa, dan manhua lintas 8 server aktif (termasuk dukungan unduhan chapter offline, riwayat baca, pengaturan pembaca penuh, serta proteksi Referer otomatis).
-- **Belajar Chord Gitar &amp; Piano (Audio DSP Engine)**
-  Analisis progresi chord langsung dari audio lagu, diselaraskan dengan baris lirik, serta menampilkan diagram jari Gitar dan tuts Piano secara interaktif.
-- **14 Tema Bergaya WCAG 2.1 + Mesin Partikel Latar**
-  Tema premium berkalibrasi kontras otomatis (AA/Large Icon 3:1 &amp; Normal Text 4.5:1) lengkap dengan lapisan partikel dinamis di latar pemutar dan antarmuka.
-- **15 Ikon Aplikasi HD Gootify + Auto-Recovery Launcher**
-  Pilih 15 variasi ikon logo **G** khas DirgaTech (`MainActivityAliasStyle01–15`) langsung dari pengaturan Tema, dilengkapi pemulihan ikon otomatis setelah update aplikasi.
-- **Font Store Global (`FontRepository` &amp; `FontDownloadWorker`)**
-  Unduh font TTF/OTF secara latar belakang untuk mengganti tipografi aplikasi, poster lagu, hingga ekspor Video Lirik.
-- **Misi Harian EXP Level 1–10 &amp; Api Streak 3-Lidah Baru**
-  Dapatkan bonus EXP melalui Misi Harian otomatis dan ikon animasi Api Streak 3-lidah bergradasi baru.
-- **Pengalih Bahasa Aplikasi (Indonesia / Inggris)**
-  Ganti bahasa aplikasi kapan saja lewat dialog pengaturan bahasa tanpa bergantung pada setelan sistem perangkat.
-- **Poster Studio Mode 2 HD/FHD &amp; Live Video Motion Photo**
-  Render poster lagu resolusi tinggi maupun ekspor Motion Photo / Video pendek FHD dengan watermark logo adaptif.
-- **Pembaruan Video Lirik Tanpa Batas 180 Detik + Lompat ke Reff**
-  Durasi video lirik kini mengikuti penuh panjang lagu (`probeAudioDurationSec`) ditambah pemilih baris lirik agar Anda bisa langsung melompat ke bagian Reff/Chorus.
-
-### Optimasi &amp; Stabilitas
-- Akselerasi startup aplikasi, penyederhanaan transisi navigasi, serta efisiensi baterai saat idle menggunakan `collectLatest` di loop latar `MusicService`.
-- Penjaga keamanan bitmap salinan (`Coil` memory cache protection) pada Video Lirik, Widget layar utama, dan Share Card.
-- Perbaikan parsing parser anime/komik untuk tag bersarang serta fallback varian TTF terdekat pada Fontsource.
+### Pembaruan Sebelumnya (`v3.5.3` &amp; `v3.5.2`)
+- **Halaman Tentang Gootify (`Powered by DIRGA TECH`) &amp; Perbaikan Crash:** Menggunakan `R.drawable.app_logo` bebas crash Android 8+, lengkap dengan kontak resmi **dirgatech.id**, **developer@dirgatech.id**, dan WhatsApp **+62 813-4851-3017**.
+- **Mode Baca Komik &amp; Webtoon (`Servers 1–8` + Offline Reader)** dan **Belajar Chord Gitar &amp; Piano DSP**.
+- **14 Tema Bergaya WCAG 2.1**, **15 Ikon Aplikasi HD Gootify**, **Font Store Global**, **Misi Harian EXP Level 1–10**, **Pengalih Bahasa ID/EN**, dan **Poster Studio HD/FHD &amp; Live Motion Photo**.
+- **Video Lirik Bebas Batas 180 Detik** + **Pemilih Baris Reff/Chorus**.
 
 ---
 
@@ -85,7 +73,7 @@ Seluruh pembaruan terbaru diterapkan secara aditif tanpa menghapus satu pun fitu
 | Kategori | Kemampuan Utama |
 | --- | --- |
 | **Pemutar &amp; Audio AI** | Streaming &amp; unduhan offline HQ, **AI Vocal Remover 2-Track** (`DualStemAudioEngine`), equalizer &amp; pengatur balans **Vokal / Instrumen** real-time, normalisasi audio, pengubah pitch/tempo. |
-| **Lirik &amp; Kreasi Konten** | Lirik sinkron multi-provider (LRCLIB, KuGou, Musixmatch, BetterLyrics, SimpMusic, PaxSenix), **Video Lirik Portrait 9:16 (5 template) &amp; Landscape 16:9**, bebas batas 180 detik, **Poster Studio HD/FHD &amp; Live Motion**. |
+| **Lirik &amp; Kreasi Konten** | Lirik sinkron multi-provider (LRCLIB, KuGou, Musixmatch, BetterLyrics, SimpMusic, PaxSenix), **Video Lirik Portrait 9:16 (5 template) &amp; Landscape 16:9**, **IDE Studio 3D (TypeScript 3D + Terminal + IntelliSense)**, **LyricsCode Style**, **Cyber Orbit HUD**, bebas batas 180 detik, **Poster Studio HD/FHD &amp; Live Motion**. |
 | **Komunitas &amp; Interaksi** | **Listen Together Dual-Mode** (Online **Gootify Server** + **LAN Wi-Fi P2P** lokal), **Voice Command (`"Hei Gootify"`)** dengan TTS lokal, **Dynamic Island** overlay sistem, Widget Home Screen. |
 | **Integrasi Akun** | Login **Spotify Dual-Provider**, import playlist Spotify ke antrean/koleksi lokal, sinkronisasi Last.fm, Discord Rich Presence, backup/restore penuh data &amp; perjalanan musik. |
 | **Eksplorasi &amp; Gamifikasi** | **Mode Baca Komik 8 Server**, **Belajar Chord Gitar &amp; Piano**, pengenal lagu ala Shazam (`libvibra_fp.so`), **Music Journey Level 1–10 + Misi Harian + Streak**, kartu rangkuman tahunan **Wrapped**. |
@@ -138,14 +126,15 @@ Seluruh pembaruan terbaru diterapkan secara aditif tanpa menghapus satu pun fitu
 
 ## Spesifikasi Teknis &amp; Verifikasi
 
-| Parameter | Nilai Terverifikasi (`v3.5.3`) |
+| Parameter | Nilai Terverifikasi (`v3.5.4`) |
 | --- | --- |
 | **Application ID** | `com.dirgatech.gootify` |
-| **Versi Aplikasi** | `3.5.3` (`versionCode: 353`) |
+| **Versi Aplikasi** | `3.5.4` (`versionCode: 354`) |
 | **Minimum / Target SDK** | Android 7.0 (API 24) — Android 16 (API 36) |
 | **ABI / Arsitektur Native** | Universal (`arm64-v8a`, `armeabi-v7a`) |
-| **Ukuran APK** | `43.128.919` byte (~41,13 MiB) |
-| **SHA-256 APK (`Gootify-3.5.3.apk`)** | `16e7402936505cd73aa33a4eb0fde8363a77706778056259e24f7434d82f372b` |
+| **Unit Test Debug** | `54 / 54 lulus` (9 suite, 0 gagal, 0 dilewati) |
+| **Ukuran APK** | `43.151.583` byte (~41,15 MiB) |
+| **SHA-256 APK (`Gootify-3.5.4.apk`)** | `68faa31901c948fa22f317b48550f57d5308f0fb1108c5a9d0fab435ca72faed` |
 | **SHA-256 Sertifikat Rilis (v2)** | `8ffb0ea999f87bcd122703ad7f77840adb948a705e8df657b6919c29da402f87` |
 | **Pemilik Sertifikat (`DN`)** | `CN=Gootify, OU=Dev, O=DirgaTech, L=Indonesia, ST=Indonesia, C=ID` |
 | **OTA Update Endpoint** | [`version.json`](https://raw.githubusercontent.com/Dirga-Tech/gootify-releases/main/version.json) |
@@ -155,7 +144,18 @@ Seluruh pembaruan terbaru diterapkan secara aditif tanpa menghapus satu pun fitu
 ## Riwayat Rilis
 
 <details open>
-<summary><strong>v3.5.3 — Perbaikan Crash &amp; Rombak Halaman Tentang Developer (Terbaru)</strong></summary>
+<summary><strong>v3.5.4 — Gaya Video Lirik Baru: IDE Studio 3D (Terbaru)</strong></summary>
+
+- Menambahkan pilihan gaya video lirik koding baru **IDE Studio 3D** (`IDE_STUDIO`) melengkapi **LyricsCode Style**.
+- Renderer vektor TypeScript 3D lengkap dengan Explorer, Tabs, Breadcrumbs, Indent Guide, Terminal Next.js live (`Compiling`/`Compiled`), dan Status Bar `Ln/Col`.
+- Efek kursor vertikal bercahaya, kotak seleksi biru, popup IntelliSense (`value`/`ref`/`type`), dan kamera zoom-out/zoom-in dinamis.
+- Mendukung penuh mode **Landscape 16:9** &amp; **Portrait 9:16**, efek salju, pulsa bass, skala &amp; offset vertikal.
+- Menambahkan 6 unit test JVM baru (`IdeStudioCodeFormatterTest`) — total **54/54 lulus**.
+
+</details>
+
+<details>
+<summary><strong>v3.5.3 — Perbaikan Crash &amp; Rombak Halaman Tentang Developer</strong></summary>
 
 - Memperbaiki crash saat membuka **Tentang Developer** dengan mengganti resource ikon ke `app_logo` VectorDrawable serta menambahkan pelindung URI aman.
 - Merombak tampilan **Tentang Gootify** menjadi **Powered by DIRGA TECH**, lengkap dengan kontak resmi **Website (`dirgatech.id`)**, **Email (`developer@dirgatech.id`)**, dan **WhatsApp (`+62 813-4851-3017`)**.
@@ -196,7 +196,7 @@ Seluruh pembaruan terbaru diterapkan secara aditif tanpa menghapus satu pun fitu
 ```text
 Dirga-Tech/gootify-releases/
 ├── assets/
-│   ├── banner.png            # Banner resmi Gootify v3.5.3 DIRGA TECH
+│   ├── banner.png            # Banner resmi Gootify v3.5.4 DIRGA TECH
 │   └── screenshots/          # 8 tangkapan layar fitur antarmuka
 ├── gif_transparan/           # Aset animasi transparan Level 1-10 (loop & up)
 ├── README.md                 # Dokumentasi & etalase rilis resmi

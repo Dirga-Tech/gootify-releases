@@ -1,6 +1,6 @@
 {
-  "versionCode": 353,
-  "versionName": "3.5.3",
-  "url": "https://github.com/Dirga-Tech/gootify-releases/releases/download/v3.5.3/Gootify-3.5.3.apk",
-  "changelog": "• Hotfix & Pembaruan Gootify v3.5.3 by DIRGA TECH\n• Perbaikan crash saat membuka menu Tentang Developer\n• Rombak total halaman Tentang Developer menampilkan identitas resmi Gootify (Powered by DIRGA TECH), Website dirgatech.id, Email developer@dirgatech.id, dan WhatsApp +62 813-4851-3017 lengkap dengan tombol salin\n• Tetap membawa seluruh fitur v3.5.2 (Mode Baca Komik 8 Server, Belajar Chord DSP, 14 Tema WCAG + 15 Ikon HD, Font Store Global, Misi Harian EXP Level 1-10, Video Lirik Bebas Durasi + Lompat Reff, AI Vocal Remover 2-Track)"
+  "versionCode": 354,
+  "versionName": "3.5.4",
+  "url": "https://github.com/Dirga-Tech/gootify-releases/releases/download/v3.5.4/Gootify-3.5.4.apk",
+  "changelog": "• Pembaruan Gootify v3.5.4 by DIRGA TECH\n• Gaya Video Lirik Koding Baru: IDE Studio 3D (melengkapi LyricsCode Style)\n• Tampilan IDE TypeScript 3D sinematik lengkap: Explorer, Tabs, Breadcrumbs, Indent Guide, Terminal Next.js live (Compiling/Compiled), dan Status Bar Ln/Col dinamis\n• Dilengkapi efek kursor vertikal bercahaya, kotak seleksi biru, popup autocomplete IntelliSense (value/ref/type), serta koreografi kamera zoom-out/zoom-in halus mengikuti kursor\n• Mendukung penuh mode Landscape 16:9 & Portrait 9:16, ukuran teks/offset vertikal, efek salju, dan pulsa bass\n• Tetap membawa seluruh fitur v3.5.3 (Halaman Tentang Developer DIRGA TECH, Komik 8 Server, Belajar Chord DSP, 14 Tema WCAG + 15 Ikon HD, Font Store Global, Misi Harian EXP Level 1-10, AI Vocal Remover 2-Track)"
 }
